@@ -33,7 +33,10 @@
 		}
 	},
 	"features": {
-		"ghcr.io/devcontainers-extra/features/pre-commit:2": {}
+		"ghcr.io/devcontainers/features/python:1": {
+      		"version": "os-provided",
+      		"toolsToInstall": "pre-commit"
+		}
 	},
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
 	"forwardPorts": [
