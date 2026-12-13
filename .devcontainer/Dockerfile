@@ -34,6 +34,3 @@ RUN curl https://htmltest.wjdp.uk | bash -s -- -b /usr/local/bin
 # Install vim and set it as git editor for convenience
 RUN apt-get update && apt-get install --yes vim
 ENV GIT_EDITOR="vim"
-
-# Required for pipx>=1.19.3 which is used to install features like pre-commit
-RUN chmod -R go-w /usr/local/py-utils
