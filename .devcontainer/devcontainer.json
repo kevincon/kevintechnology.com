@@ -34,7 +34,7 @@
 	},
 	"features": {
 		"ghcr.io/devcontainers/features/python:1": {
-      		"version": "none",
+      		"version": "os-provided",
       		"toolsToInstall": "pre-commit"
 		}
 	},
