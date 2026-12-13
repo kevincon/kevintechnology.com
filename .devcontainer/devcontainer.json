@@ -33,12 +33,10 @@
 		}
 	},
 	"features": {
-		"ghcr.io/devcontainers-extra/features/pre-commit:2": {}
+		"ghcr.io/devcontainers/features/python:1": {
+      		"version": "none",
+      		"toolsToInstall": "pre-commit"
 	},
-	"containerEnv": {
-	    "PIPX_HOME": "/opt/pipx",
-	    "PIPX_BIN_DIR": "/usr/local/bin"
-    },
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
 	"forwardPorts": [
 		1313
